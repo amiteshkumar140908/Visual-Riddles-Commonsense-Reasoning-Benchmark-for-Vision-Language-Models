@@ -64,6 +64,6 @@ Extend the benchmark to real-world images
 
 References
 
-Visual Riddles Paper (link placeholder)
+Visual Riddles Paper (https://proceedings.neurips.cc/paper_files/paper/2024/hash/fbf5efe979e6754dc06a0869233f2510-Abstract-Datasets_and_Benchmarks_Track.html)
 
 Vision-Language Models Overview (link placeholder)
